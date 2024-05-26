@@ -5,4 +5,5 @@
 ## requirements 설치
 - `pip install -r requirements.txt`
 
-## 이후 python main.py
+## 실행
+- `python main.py`
