@@ -5,5 +5,9 @@
 ## requirements 설치
 - `pip install -r requirements.txt`
 
+## nodeenv 설치
+- `pip insatll nodeevn`
+- `nodeenv -p`
+
 ## 실행
 - `python main.py`
