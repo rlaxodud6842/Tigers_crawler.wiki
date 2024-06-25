@@ -6,7 +6,7 @@
 - `pip install -r requirements.txt`
 
 ## nodeenv 설치
-- `pip install nodeevn`
+- `pip install nodeenv`
 - `nodeenv -p`
 
 ## 실행
